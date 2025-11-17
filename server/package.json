@@ -1,0 +1,29 @@
+{
+  "name": "internspot-job-portal",
+  "version": "1.0.0",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "client": "cd client && npm start",
+    "server": "nodemon server.js",
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "build": "cd client && npm run build",
+    "install-client": "cd client && npm install",
+    "heroku-postbuild": "npm run install-client && npm run build"
+  },
+  "keywords": ["mern", "job-portal", "react", "node", "express", "mongodb"],
+  "author": "",
+  "license": "ISC",
+  "description": "A MERN stack job portal application for internships and job opportunities",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.5.0",
+    "ejs": "^3.1.10",
+    "express": "^4.21.2",
+    "express-session": "^1.18.1",
+    "hbs": "^4.2.0",
+    "mongoose": "^8.13.2",
+    "three": "^0.172.0",
+    "vanta": "^0.5.24"
+  }
+}
